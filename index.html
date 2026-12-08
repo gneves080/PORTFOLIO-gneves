@@ -205,7 +205,17 @@ const PROJECTS = [
   problema:"Versão do clássico jogo da cobrinha que roda direto no navegador, no computador ou no celular.",
   funcs:["Controle por setas, WASD ou botões na tela","Pontuação e detecção de colisão","Comida em posição aleatória","Fim de jogo e reinício"],
   tech:["JavaScript","HTML5 Canvas","CSS3"],
-  destaque:"Laço de jogo com estado simples e renderização em canvas, sem bibliotecas externas."}
+  destaque:"Laço de jogo com estado simples e renderização em canvas, sem bibliotecas externas."},
+ {nome:"LogiTrack — Rastreamento de Entregas",status:"concluido",demo:"",code:"https://github.com/gneves080/logitrack",img:"",
+  problema:"Sistema de rastreamento de entregas dividido em 5 microsserviços independentes, que se comunicam por REST e por eventos no Kafka.",
+  funcs:["Login com JWT e perfis ADMIN, CLIENTE e ENTREGADOR","Criação, consulta e cancelamento de pedidos","Atribuição de entregador ao pedido criado","Histórico de rastreamento por pedido","Swagger em cada serviço e teste de fluxo completo por script"],
+  tech:["Java","Spring Boot","Apache Kafka","PostgreSQL","DynamoDB (LocalStack)","JWT","Docker Compose","Swagger / OpenAPI","JUnit","Mockito"],
+  destaque:"Fluxo de pedidos orientado a eventos, token JWT validado localmente em cada serviço e ambiente completo com um único docker compose up."},
+ {nome:"Skepsi",status:"desenvolvimento",demo:"",code:"https://github.com/gneves080/Projeto-Skepsi",img:"",
+  problema:"Interface web para psicólogos organizarem pacientes e prontuários em um só lugar.",
+  funcs:["Login de acesso","Cadastro e lista de pacientes","Área de prontuário por paciente"],
+  tech:["JavaScript","Node.js"],
+  destaque:"MVP com frontend e backend separados no repositório."}
 ];
 /* ===================================== */
 const I={
